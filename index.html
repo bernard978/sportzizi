@@ -85,7 +85,7 @@
 
       <!-- Right Actions -->
       <div class="flex items-center gap-3 sm:gap-5">
-        <button onclick="showToast('Aucune offre disponible pour le moment.')" title="Cadeaux" class="rounded-full p-2 text-slate-600 transition hover:bg-slate-100">
+        <button onclick="showToast('Aucune bite disponible pour le moment.')" title="Cadeaux" class="rounded-full p-2 text-slate-600 transition hover:bg-slate-100">
           <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
             <path stroke-linecap="round" stroke-linejoin="round" d="M20 12v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8m16 0H4m16 0l-1.5-4h-13L4 12m8-4v14m0-14c-1.5 0-3-1-3-2.5S10.5 3 12 3s3 1 3 2.5S13.5 8 12 8z"/>
           </svg>
@@ -132,8 +132,8 @@
 
       <!-- Tab Content: Mes équipes -->
       <div id="home-content-teams" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 pt-4 fade-in">
-        <!-- Team Card: LNBiteite -->
-        <div onclick="openWorkspace('dashboard', 'LNBiteite')" class="group relative cursor-pointer rounded-xl border border-slate-200 bg-white p-5 pt-10 shadow-sm transition hover:border-slate-300 hover:shadow-md">
+        <!-- Team Card: LNBite -->
+        <div onclick="openWorkspace('dashboard', 'LNBite')" class="group relative cursor-pointer rounded-xl border border-slate-200 bg-white p-5 pt-10 shadow-sm transition hover:border-slate-300 hover:shadow-md">
           <!-- Overlapping Shield Circle -->
           <div class="absolute -top-7 left-5 flex h-16 w-16 items-center justify-center rounded-full border border-slate-200 bg-[#f7f8fa] shadow-sm">
             <svg class="h-8 w-8 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
@@ -144,18 +144,18 @@
           <!-- Top Right Badges -->
           <div class="absolute right-4 top-4 flex items-center gap-2.5">
             <span class="rounded-full bg-[#8e62c7] px-3 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-white">CLUB</span>
-            <button onclick="event.stopPropagation(); openWorkspace('messagerie', 'LNBiteite')" class="text-slate-400 hover:text-slate-700" title="Messagerie">
+            <button onclick="event.stopPropagation(); openWorkspace('messagerie', 'LNBite')" class="text-slate-400 hover:text-slate-700" title="Messagerie">
               <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
               </svg>
             </button>
-            <button onclick="event.stopPropagation(); showToast('Options de l\'équipe LNBiteite')" class="text-slate-400 hover:text-slate-700" title="Plus">
+            <button onclick="event.stopPropagation(); showToast('Options de l\'équipe LNBite')" class="text-slate-400 hover:text-slate-700" title="Plus">
               <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
                 <circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/>
               </svg>
             </button>
           </div>
-          <h3 class="mt-2 text-lg font-bold text-slate-900 group-hover:text-[#6b1d1d] transition">LNBiteite</h3>
+          <h3 class="mt-2 text-lg font-bold text-slate-900 group-hover:text-[#6b1d1d] transition">LNBite</h3>
           <div class="mt-2 space-y-1.5 text-sm text-slate-500">
             <div class="flex items-center gap-2">
               <svg class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
@@ -213,7 +213,7 @@
 
       <!-- Tab Content: Mes clubs -->
       <div id="home-content-clubs" class="hidden grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 pt-4 fade-in">
-        <div onclick="openWorkspace('dashboard', 'LNBiteite')" class="group relative cursor-pointer rounded-xl border border-slate-200 bg-white p-5 pt-10 shadow-sm transition hover:border-slate-300 hover:shadow-md">
+        <div onclick="openWorkspace('dashboard', 'LNBite')" class="group relative cursor-pointer rounded-xl border border-slate-200 bg-white p-5 pt-10 shadow-sm transition hover:border-slate-300 hover:shadow-md">
           <div class="absolute -top-7 left-5 flex h-16 w-16 items-center justify-center rounded-full border border-slate-200 bg-white shadow-sm overflow-hidden">
             <!-- Minimalist Club Crest -->
             <div class="flex flex-col items-center justify-center text-center leading-none">
@@ -285,7 +285,7 @@
           <div class="flex items-center gap-2.5">
             <span class="h-2.5 w-2.5 rounded-sm bg-blue-500"></span>
             <div class="leading-tight">
-              <div id="sidebar-team-name" class="text-sm font-semibold text-white">LNBiteite</div>
+              <div id="sidebar-team-name" class="text-sm font-semibold text-white">LNBite</div>
               <div class="text-[11px] text-white/70">CN Nyon WP</div>
             </div>
           </div>
@@ -328,8 +328,8 @@
 
         <!-- Profile Link -->
         <button data-nav="profile" onclick="openWorkspace('profile')" class="sidebar-link mt-4 flex w-full items-center gap-2.5 rounded-lg px-3 py-2.5 text-white/90 transition hover:bg-white/10">
-          <img src="https://placehold.co/64x64/c7b299/ffffff?text=BA" alt="Badis Azouni" class="h-6 w-6 rounded-full object-cover ring-1 ring-white/40"/>
-          <span class="truncate text-sm">Badis Azouni</span>
+          <img src="https://placehold.co/64x64/c7b299/ffffff?text=BA" alt="Badis Azizi" class="h-6 w-6 rounded-full object-cover ring-1 ring-white/40"/>
+          <span class="truncate text-sm">Badis Azizi</span>
         </button>
       </nav>
     </aside>
@@ -348,20 +348,20 @@
             </button>
             <span>CN Nyon WP</span>
             <span class="text-slate-300">›</span>
-            <button onclick="openWorkspace('dashboard')" id="breadcrumb-team" class="font-medium text-slate-700 hover:text-[#6b1d1d]">LNBiteite</button>
+            <button onclick="openWorkspace('dashboard')" id="breadcrumb-team" class="font-medium text-slate-700 hover:text-[#6b1d1d]">LNBite</button>
             <span id="breadcrumb-sep" class="hidden text-slate-300">›</span>
             <span id="breadcrumb-page" class="hidden font-medium text-slate-800"></span>
           </nav>
         </div>
 
         <div class="flex items-center gap-2.5 sm:gap-4">
-          <button onclick="showToast('Aucune offre disponible.')" class="rounded-full p-1.5 text-[#6b1d1d] hover:bg-rose-50">
+          <button onclick="showToast('Aucune bite disponible.')" class="rounded-full p-1.5 text-[#6b1d1d] hover:bg-rose-50">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8m16 0H4m16 0l-1.5-4h-13L4 12m8-4v14"/></svg>
           </button>
           <button onclick="showToast('Aucune nouvelle notification.')" class="rounded-full p-1.5 text-[#6b1d1d] hover:bg-rose-50">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
           </button>
-          <button onclick="showToast('Boutique du club')" class="rounded-full p-1.5 text-[#6b1d1d] hover:bg-rose-50">
+          <button onclick="showToast('Sex shop du club')" class="rounded-full p-1.5 text-[#6b1d1d] hover:bg-rose-50">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M16 4l4 3-2 4-2-1v9H8v-9l-2 1-2-4 4-3h8z"/></svg>
           </button>
           <button onclick="openWorkspace('profile')" class="flex items-center gap-2 rounded-full py-1 pl-1 pr-2 hover:bg-slate-200/60">
@@ -374,10 +374,10 @@
       <!-- Workspace Content Container -->
       <main class="flex-1 px-4 pb-12 pt-4 sm:px-8">
 
-        <!-- ====== VIEW 2: TABLEAU DE BORD ====== -->
+        <!-- ====== VIEW 2: Tableau de bite ====== -->
         <section id="page-dashboard" class="ws-page fade-in">
-          <h1 class="text-2xl font-bold text-[#c84b44]">Tableau de bord</h1>
-          <p class="mb-6 text-sm text-slate-500">Consultez l'actualité de votre équipe.</p>
+          <h1 class="text-2xl font-bold text-[#c84b44]">Tableau de bite</h1>
+          <p class="mb-6 text-sm text-slate-500">Consultez l'actualité de votre zizi.</p>
 
           <div class="grid grid-cols-1 gap-6 xl:grid-cols-4">
             <!-- Left 3 Columns -->
@@ -397,7 +397,7 @@
                 </div>
                 <div class="flex flex-1 flex-col justify-between gap-4 sm:flex-row">
                   <div class="space-y-1.5">
-                    <h2 id="dash-team-title" class="text-xl font-bold text-slate-800">LNBiteite</h2>
+                    <h2 id="dash-team-title" class="text-xl font-bold text-slate-800">LNBite</h2>
                     <div class="text-sm text-slate-500">Sport : <span class="font-medium text-slate-700">Water-</span></div>
                     <div class="text-sm text-slate-500">Pays : <span class="font-medium text-slate-700">Switzerland</span></div>
                     <div class="text-sm text-slate-500">Année de fondation : <span class="font-medium text-slate-700">1912</span></div>
@@ -491,7 +491,7 @@
                 </div>
                 <div class="mt-6 space-y-3 text-sm">
                   <div class="flex items-center justify-between">
-                    <div class="flex items-center gap-2.5"><span class="h-3.5 w-3.5 rounded-sm bg-[#68b96a]"></span><span class="text-slate-600">Victoire</span></div>
+                    <div class="flex items-center gap-2.5"><span class="h-3.5 w-3.5 rounded-sm bg-[#68b96a]"></span><span class="text-slate-600">Backshots donnés</span></div>
                     <span class="font-semibold text-slate-800">0</span>
                   </div>
                   <div class="flex items-center justify-between">
@@ -499,7 +499,7 @@
                     <span class="font-semibold text-slate-800">0</span>
                   </div>
                   <div class="flex items-center justify-between">
-                    <div class="flex items-center gap-2.5"><span class="h-3.5 w-3.5 rounded-sm bg-[#d9534f]"></span><span class="text-slate-600">Défaite</span></div>
+                    <div class="flex items-center gap-2.5"><span class="h-3.5 w-3.5 rounded-sm bg-[#d9534f]"></span><span class="text-slate-600">Backshot encaissés</span></div>
                     <span class="font-semibold text-slate-800">0</span>
                   </div>
                 </div>
@@ -753,7 +753,7 @@
                   <img src="https://placehold.co/64x64/334155/ffffff?text=JR" alt="Julien" class="h-10 w-10 rounded-full object-cover"/>
                   <div class="min-w-0">
                     <div class="text-sm font-bold text-slate-800">Discussion du 18/12</div>
-                    <div class="truncate text-xs text-slate-400">Alex Miracola, Badis Azouni, Dario Josua, David Braga...</div>
+                    <div class="truncate text-xs text-slate-400">Alex Miracola, Badis Azizi, Dario Josua, Dabite Braga...</div>
                   </div>
                 </div>
                 <button class="text-slate-400 hover:text-slate-700">•••</button>
@@ -800,9 +800,9 @@
           </div>
         </section>
 
-        <!-- ====== VIEW 8: PROFIL DE BADIS AZOUNI ====== -->
+        <!-- ====== VIEW 8: PROFIL DE BADIS Azizi ====== -->
         <section id="page-profile" class="ws-page hidden fade-in">
-          <h1 class="mb-6 text-2xl font-bold text-[#c84b44]">Profil de Badis Azouni</h1>
+          <h1 class="mb-6 text-2xl font-bold text-[#c84b44]">Profil de Badis Azizi</h1>
 
           <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
             <!-- Left Profile Card Menu -->
@@ -810,12 +810,12 @@
               <div class="overflow-hidden rounded-xl border border-slate-200/80 bg-white shadow-sm">
                 <div class="flex flex-col items-center p-6 text-center">
                   <div class="relative mb-3">
-                    <img src="https://placehold.co/160x160/c7b299/ffffff?text=BA" alt="Badis Azouni" class="h-24 w-24 rounded-full object-cover ring-2 ring-slate-100"/>
+                    <img src="https://placehold.co/160x160/c7b299/ffffff?text=BA" alt="Badis Azizi" class="h-24 w-24 rounded-full object-cover ring-2 ring-slate-100"/>
                     <button onclick="showToast('Modifier la photo')" class="absolute bottom-0 right-0 flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm hover:bg-slate-50">
                       <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><circle cx="12" cy="13" r="3"/></svg>
                     </button>
                   </div>
-                  <h2 class="text-lg font-bold text-slate-900">Badis Azouni</h2>
+                  <h2 class="text-lg font-bold text-slate-900">Badis Azizi</h2>
                   <p class="text-xs text-slate-500">+41791926299</p>
                   <p class="text-xs text-slate-500">croutonpetitnerd@gmail.com</p>
                   <span class="mt-3 rounded-full bg-[#68b96a] px-3.5 py-1 text-xs font-medium text-white">Disponible</span>
@@ -841,7 +841,7 @@
                   <form onsubmit="saveProfile(event)" class="max-w-lg space-y-4">
                     <div class="grid grid-cols-1 items-center gap-2 sm:grid-cols-3">
                       <label class="text-sm text-slate-500">Nom *</label>
-                      <input type="text" value="Azouni" required class="rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:border-[#c84b44] focus:outline-none sm:col-span-2"/>
+                      <input type="text" value="Azizi" required class="rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:border-[#c84b44] focus:outline-none sm:col-span-2"/>
                     </div>
                     <div class="grid grid-cols-1 items-center gap-2 sm:grid-cols-3">
                       <label class="text-sm text-slate-500">Prénom *</label>
@@ -902,7 +902,7 @@
                     </div>
                     <div class="grid grid-cols-1 items-center gap-2 sm:grid-cols-3">
                       <label class="text-sm text-slate-500">Nom *</label>
-                      <input type="text" value="Azouni" class="rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-800 sm:col-span-2 focus:outline-none"/>
+                      <input type="text" value="Azizi" class="rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-800 sm:col-span-2 focus:outline-none"/>
                     </div>
                     <div class="grid grid-cols-1 items-center gap-2 sm:grid-cols-3">
                       <label class="text-sm text-slate-500">Prénom *</label>
@@ -1030,13 +1030,13 @@
   <script>
     // FULL 19 PLAYER ROSTER BASED ON EFFECTIF VIEW
     const ROSTER = [
-      { id: 1, nom: 'Akulinin', prenom: 'Platon', dob: '19/04/2010', initials: 'PA', bg: '334155' },
-      { id: 2, nom: 'Azouni', prenom: 'Badis', dob: '11/07/2009', initials: 'BA', bg: 'c7b299', self: true },
-      { id: 3, nom: 'Boutahar', prenom: 'Naïl', dob: '13/06/2012', initials: 'NB', bg: '1e293b' },
-      { id: 4, nom: 'Braga', prenom: 'David', dob: '05/01/2012', initials: 'DB', bg: 'e9d5d5', text: '7f1d1d' },
-      { id: 5, nom: 'Desana', prenom: 'Marco', dob: '05/08/2008', initials: 'MD', bg: '475569' },
+      { id: 1, nom: 'akulibite', prenom: 'Platon', dob: '19/04/2010', initials: 'PA', bg: '334155' },
+      { id: 2, nom: 'Azizi', prenom: 'Badis', dob: '11/07/2009', initials: 'BA', bg: 'c7b299', self: true },
+      { id: 3, nom: 'Beuteuhar', prenom: 'Naïl', dob: '13/06/2012', initials: 'NB', bg: '1e293b' },
+      { id: 4, nom: 'Braga', prenom: 'Dabite', dob: '05/01/2012', initials: 'DB', bg: 'e9d5d5', text: '7f1d1d' },
+      { id: 5, nom: 'Detana', prenom: 'Marco', dob: '05/08/2008', initials: 'MD', bg: '475569' },
       { id: 6, nom: 'Fontanella', prenom: 'Rafael', dob: '05/08/2009', initials: 'RF', bg: '64748b' },
-      { id: 7, nom: 'Fratino Malhame', prenom: 'Davide', dob: '24/03/2012', initials: 'DF', bg: 'e9d5d5', text: '7f1d1d' },
+      { id: 7, nom: 'Fratino Malhame', prenom: 'Dabitee', dob: '24/03/2012', initials: 'DF', bg: 'e9d5d5', text: '7f1d1d' },
       { id: 8, nom: 'Hermoso', prenom: 'Yago', dob: '10/02/2012', initials: 'YH', bg: '0f172a' },
       { id: 9, nom: 'Klyucharev', prenom: 'Mikhail', dob: '01/03/2010', initials: 'MK', bg: 'e9d5d5', text: '7f1d1d' },
       { id: 10, nom: 'Kralik', prenom: 'Peter', dob: '20/08/2011', initials: 'PK', bg: '1e293b' },
@@ -1051,7 +1051,7 @@
       { id: 19, nom: 'VIRIOT', prenom: 'Sebastien', dob: '10/04/1991', initials: 'SV', bg: '1e293b' }
     ];
 
-    let currentTeam = 'LNBiteite';
+    let currentTeam = 'LNBite';
     let toastTimer;
 
     function showToast(msg) {
@@ -1091,7 +1091,7 @@
 
       const cta = document.getElementById('home-primary-cta');
       if (tab === 'clubs') {
-        cta.textContent = 'Créer un club';
+        cta.textContent = 'Lécher un zizi';
         cta.className = 'rounded-lg bg-[#8e62c7] px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-[#7c52b3]';
       } else {
         cta.textContent = 'Créer une nouvelle équipe';
@@ -1123,7 +1123,7 @@
         presences: 'Présences',
         statistiques: 'Statistiques',
         messagerie: 'Messagerie',
-        profile: 'Effectif › Profil de Badis Azouni',
+        profile: 'Effectif › Profil de Badis Azizi',
       };
       const sep = document.getElementById('breadcrumb-sep');
       const pg = document.getElementById('breadcrumb-page');
@@ -1138,7 +1138,7 @@
     }
 
     function switchTeamName() {
-      const next = currentTeam === 'LNBiteite' ? 'U18' : 'LNBiteite';
+      const next = currentTeam === 'LNBite' ? 'U18' : 'LNBite';
       openWorkspace('dashboard', next);
       showToast('Équipe sélectionnée : ' + next);
     }
@@ -1210,7 +1210,7 @@
         <img src="https://placehold.co/64x64/c7b299/ffffff?text=BA" alt="Badis" class="mt-1 h-8 w-8 rounded-full object-cover"/>
         <div class="max-w-xl">
           <div class="mb-1 flex items-baseline gap-2">
-            <span class="text-xs font-semibold text-slate-700">Badis Azouni</span>
+            <span class="text-xs font-semibold text-slate-700">Badis Azizi</span>
             <span class="text-[11px] text-slate-400">${time}</span>
           </div>
           <div class="rounded-2xl bg-rose-50 px-4 py-2.5 text-sm text-slate-800 border border-rose-100"></div>
